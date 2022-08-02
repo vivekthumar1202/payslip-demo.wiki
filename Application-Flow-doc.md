@@ -1,32 +1,33 @@
-Application Flow
+# Application Flow
 
-- Based on application use we can run a cluster mode in a production environment based on the required system resources.
+ * Based on application use we can run a cluster mode in a production environment based on the required system resources.
 
-- Initialise Cron. We have many options like node-cron, Agenda or system cron job to create cron jobs.
+ * Initialise Cron. We have many options like node-cron, Agenda or system cron job to create cron jobs.
 
-- We have 1000+ Users so do not fetch all Users at one time. 
-* Fetch Users data into Chunk based on counts/some groups like (account/developers/teams).
-* Otherwise the system is too busy to operate all users at one time.
-* Also we need to create a micro service or server less function so during this execution the main thread/process is not blocked.
+ * We have 1000+ Users so do not fetch all Users at one time.
+ 
+ * Fetch Users data into Chunk based on counts/some groups like (account/developers/teams).
+ * Otherwise the system is too busy to operate all users at one time.
+ * Also we need to create a micro service or server less function so during this execution the main thread/process is not blocked.
 
-​​- Send data to external service (serverless function/microservices) using transporter like TCP/HTTP, queque mechanism like rabbitMQ/activeMQ
-
-
-
-
-On External Service
-
-Step 1: Check leave count and calculate salary based on the working day of the user and also calculate additional amount if applied.
-
-Step 2: Generate PDF payslip using pdf libs like pdfjs/pdfmake etc.
-
-Step 3: Generate email content with payslip attachment.
-
-Step 4: Send email to the user. We can use SMTP or any third party email service like Sendgrid/Mailchimp.
+​​ * Send data to external service (serverless function/microservices) using transporter like TCP/HTTP, queque mechanism like rabbitMQ/activeMQ
 
 
 
-Application Structure 
+
+# On External Service
+
+ * Step 1: Check leave count and calculate salary based on the working day of the user and also calculate additional amount if applied.
+
+ * Step 2: Generate PDF payslip using pdf libs like pdfjs/pdfmake etc.
+
+ * Step 3: Generate email content with payslip attachment.
+
+ * Step 4: Send email to the user. We can use SMTP or any third party email service like Sendgrid/Mailchimp.
+
+
+
+# Application Structure 
 
 logs 
 - All application logs will be written in this folder.
