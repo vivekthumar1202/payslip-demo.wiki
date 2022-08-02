@@ -6,7 +6,7 @@
  * Fetch Users data into Chunk based on counts/some groups like (account/developers/teams).
  * Otherwise the system is too busy to operate all users at one time.
  * Also we need to create a micro service or server less function so during this execution the main thread/process is not blocked.
-​​ * Send data to external service (serverless function/microservices) using transporter like TCP/HTTP, queque mechanism like rabbitMQ/activeMQ
+ * Send data to external service (serverless function/microservices) using transporter like TCP/HTTP, queque mechanism like rabbitMQ/activeMQ.
 
 
 
